@@ -1,0 +1,1 @@
+pdf-ocr · [README](https://github.com/fabriziosalmi/pdf-ocr#readme) · [Documentation](https://fabriziosalmi.github.io/pdf-ocr/) · [Report a bug](https://github.com/fabriziosalmi/pdf-ocr/issues/new) · [Report a vulnerability privately](https://github.com/fabriziosalmi/pdf-ocr/blob/main/SECURITY.md)
